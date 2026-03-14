@@ -1,4 +1,4 @@
-# homehero
+# HomeHero
 
 A new Flutter project.
 
