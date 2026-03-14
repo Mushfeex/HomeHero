@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "51965740922",
+    "project_id": "homehero-bc8d9",
+    "storage_bucket": "homehero-bc8d9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:51965740922:android:b31bc20b198306e7e578c3",
+        "android_client_info": {
+          "package_name": "com.example.homehero"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCqfJXvjI1FF2DX4B6Ef7H0pn4WzZWYj0E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
